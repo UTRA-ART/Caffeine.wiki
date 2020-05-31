@@ -32,14 +32,14 @@ In the interest of time, we put links to external documentation to help get you 
 
 ## Simulation ##
 - [Gazebo](http://gazebosim.org/tutorials)
+  - [Importing CAD models](TODO)
+  - [Plugins](http://gazebosim.org/tutorials?tut=ros_gzplugins)
+  - [World Creation](http://gazebosim.org/tutorials?cat=build_world)
 - [RViz](http://wiki.ros.org/rviz)
-  - RViz: [[Custom RViz Configuration]]
+  - [[Custom RViz Configuration]]
 - [URDF](http://wiki.ros.org/urdf/Tutorials)
   - [[Caffeine Robot Description File Structure]]
   - [[Publishing the TF Tree]]
-- Gazebo: [Importing CAD models](TODO)
-- Gazebo: [Plugins](http://gazebosim.org/tutorials?tut=ros_gzplugins)
-- Gazebo: [World Creation](http://gazebosim.org/tutorials?cat=build_world)
 
 ## Navigation ##
 - [What is Odometry](Erick's wiki page)
@@ -47,4 +47,4 @@ In the interest of time, we put links to external documentation to help get you 
 - [Navigation Stack](http://wiki.ros.org/navigation)
   - [Occupancy Grid](http://docs.ros.org/melodic/api/nav_msgs/html/msg/OccupancyGrid.html)
 - [RTAB Map](http://wiki.ros.org/rtabmap_ros)
-- (Optional) [AMCL](Michael's wiki page)
+- (Optional) [[Using AMCL to Localize Against a Static Map]]
