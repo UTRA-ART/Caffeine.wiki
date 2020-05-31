@@ -35,7 +35,7 @@ In the interest of time, we put links to external documentation to help get you 
 - [RViz](http://wiki.ros.org/rviz)
   - RViz: [[Custom RViz Configuration]]
 - [URDF](http://wiki.ros.org/urdf/Tutorials)
-  - Robot Description: [Understanding what is needed for Simulating Caffeine](KJ's wiki)
+  - [[Caffeine Robot Description File Structure]]
   - [[Publishing the TF Tree]]
 - Gazebo: [Importing CAD models](TODO)
 - Gazebo: [Plugins](http://gazebosim.org/tutorials?tut=ros_gzplugins)
