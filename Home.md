@@ -1,3 +1,5 @@
+**Written by:** [Erick Mejia Uzeda](https://github.com/erickmu1)
+
 Welcome to the Caffeine wiki! Development is done in ROS melodic on Ubuntu 18.04 LTS.
 > The information here is intended to help you get started to work on Caffeine.
 
@@ -34,6 +36,7 @@ In the interest of time, we put links to external documentation to help get you 
   - RViz: [[Custom RViz Configuration]]
 - [URDF](http://wiki.ros.org/urdf/Tutorials)
   - Robot Description: [Understanding what is needed for Simulating Caffeine](KJ's wiki)
+  - [[Publishing the TF Tree]]
 - Gazebo: [Importing CAD models](TODO)
 - Gazebo: [Plugins](http://gazebosim.org/tutorials?tut=ros_gzplugins)
 - Gazebo: [World Creation](http://gazebosim.org/tutorials?cat=build_world)
