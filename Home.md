@@ -21,10 +21,10 @@ In the interest of time, we put links to external documentation to help get you 
 ## ROS Fundamentals ##
 - [What is ROS](https://www.ros.org/about-ros/)
 - [ROS architecture](http://wiki.ros.org/ROS/Concepts)
-- [ROS nodes](http://wiki.ros.org/Nodes)
-- [ROS topics](http://wiki.ros.org/Topics)
-- [ROS workspaces](http://wiki.ros.org/catkin/workspaces)
-- [ROS packages](http://wiki.ros.org/Packages)
+  - [ROS nodes](http://wiki.ros.org/Nodes)
+  - [ROS topics](http://wiki.ros.org/Topics)
+  - [ROS workspaces](http://wiki.ros.org/catkin/workspaces)
+  - [ROS packages](http://wiki.ros.org/Packages)
 - [ROS graph](http://wiki.ros.org/rqt_graph)
 - [ROS transforms](http://wiki.ros.org/tf)
 - [ROS commands](http://wiki.ros.org/ROS/CommandLineTools)
@@ -42,8 +42,8 @@ In the interest of time, we put links to external documentation to help get you 
   - [[Publishing the TF Tree]]
 
 ## Navigation ##
-- [What is Odometry](Erick's wiki page)
-  - Fusing odometry: [robot_localization](http://docs.ros.org/melodic/api/robot_localization/html/index.html)
+- [[Odometry General Information]]
+  - [[Configuring Odometry in ROS]]
 - [Navigation Stack](http://wiki.ros.org/navigation)
   - [Occupancy Grid](http://docs.ros.org/melodic/api/nav_msgs/html/msg/OccupancyGrid.html)
 - [RTAB Map](http://wiki.ros.org/rtabmap_ros)
