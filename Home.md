@@ -30,8 +30,8 @@ In the interest of time, we put links to external documentation to help get you 
 
 ## Simulation ##
 - [Gazebo](http://gazebosim.org/tutorials)
-- [Rviz](http://wiki.ros.org/rviz)
-  - Rviz: [Custom configuration](Trudie's wiki)
+- [RViz](http://wiki.ros.org/rviz)
+  - RViz: [[Custom RViz Configuration]]
 - [URDF](http://wiki.ros.org/urdf/Tutorials)
   - Robot Description: [Understanding what is needed for Simulating Caffeine](KJ's wiki)
 - Gazebo: [Importing CAD models](TODO)
