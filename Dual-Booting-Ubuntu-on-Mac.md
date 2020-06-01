@@ -35,7 +35,7 @@ By default you will directly boot into Ubuntu when you boot your computer and ha
   - Mac OSX Catalina balenaEtcher fail workaround (open app using sudo): https://github.com/balena-io/etcher/issues/2933
 
 ## Removing Volumes (Linux from Mac) ##
-> To install Ubuntu 18 given that I had Ubuntu 16, I decided to re-install Ubuntu by deleting then creating a new bigger, partition. What follows is the process I had to go through to create this partition
+> To install Ubuntu 18 given that I had Ubuntu 16, I decided to re-install Ubuntu by deleting then creating a new, bigger partition. What follows is the process I had to go through to create this partition
 
 Say we made a new partition and installed Linux on it, hence we have a new Volume (in general 2 volumes, one for Linux swap and the other for the Linux Filesystem). Now we want to remove Linux and give all that space back to our main operating system. On MacOSX we use [`diskutil`](https://ss64.com/osx/diskutil.html):
 ```
