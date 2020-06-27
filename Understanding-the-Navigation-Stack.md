@@ -1,6 +1,6 @@
 **Written by:** [Erick Mejia Uzeda](https://github.com/erickmu1)
 
-The Navigation Stack serves to autonomously plan and navigate the robot to a specified navigation goal (`move_base_simple/goal`). As shown in the figure below, it requires the following inputs:
+The [Navigation Stack](http://wiki.ros.org/navigation) serves to autonomously plan and navigate the robot to a specified navigation goal (`move_base_simple/goal`). As shown in the figure below, it requires the following inputs:
 - tf tree
 - odometry
 - sensors (eg. Lidar, Camera)
