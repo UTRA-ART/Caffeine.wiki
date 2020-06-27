@@ -44,7 +44,7 @@ In the interest of time, we put links to external documentation to help get you 
 ### Navigation ###
 - [[Odometry General Information]]
   - [[Configuring Odometry in ROS]]
-- [Navigation Stack](http://wiki.ros.org/navigation)
+- [[Understanding the Navigation Stack]]
   - [Occupancy Grid](http://docs.ros.org/melodic/api/nav_msgs/html/msg/OccupancyGrid.html)
 - [RTAB Map](http://wiki.ros.org/rtabmap_ros)
 - [[Using AMCL to Localize Against a Static Map]] (Optional)
