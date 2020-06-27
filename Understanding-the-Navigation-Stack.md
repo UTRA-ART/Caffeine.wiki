@@ -45,3 +45,7 @@ Performs global path planning using the `global_costmap`. The available paramete
 ## [base_local_planner](http://wiki.ros.org/base_local_planner) ##
 
 Performs local path planning using both information about the global plan and the `local_costmap`. As the main sections highlight, there are parameters for Target Scoring - will enable some degree of trajectory *optimization*, Goal Tolerance and Robot Configuration - set velocity and acceleration constraints.
+
+___
+
+Here is another Navigation Stack tuning guide: http://wiki.ros.org/navigation/Tutorials/Navigation%20Tuning%20Guide. It provides a more in-depth look into how one would go about tuning. It also links to [this](http://kaiyuzheng.me/documents/navguide.pdf) paper, from which the prior ROS wiki is based on.
