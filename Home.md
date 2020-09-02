@@ -18,7 +18,7 @@ Once you have installed Ubuntu, head over to the [README](https://github.com/UTR
 In the interest of time, we put links to external documentation to help get you accustomed with key concepts in ROS that pertain to Caffeine.
 > **TODO:** Add summaries for main sections to avoid viewers having to navigate through large documentation
 
-### ROS Fundamentals ###
+### [[ROS Fundamentals]] ###
 - [What is ROS?](https://www.ros.org/about-ros/)
 - [ROS architecture](http://wiki.ros.org/ROS/Concepts)
   - [ROS nodes](http://wiki.ros.org/Nodes)
