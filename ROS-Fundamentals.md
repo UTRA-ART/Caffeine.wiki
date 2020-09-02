@@ -1,3 +1,6 @@
+**Written by:** [Erick Mejia Uzeda](https://github.com/erickmu1)
+> Use the [SumoROS](https://github.com/erickmu1/SumoROS) repo to show examples for how to use concepts covered in this wiki!
+
 ROS stands for **Robot Operating System** and serves as a framework for coding up robots. ROS is open source and has a large community of contributors for a variety of packages. Lots of things you will learn and more can be found in [ROS Answers](https://answers.ros.org/questions/), but to cover the fundamentals this wiki will go over:
 > A good resources to consult is the book: [A Gentle Introduction to ROS](https://www.cse.sc.edu/~jokane/agitr/)
 
