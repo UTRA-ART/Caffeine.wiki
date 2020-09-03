@@ -4,7 +4,7 @@
 To understand how the robot moves and the relationship between the various components, we must publish (broadcast) such data so that it can be appropriately converted from one coordinate frame to another. For some examples of why this is important, see the [tf Robot Setup](http://wiki.ros.org/navigation/Tutorials/RobotSetup/TF).
 
 A default `robot_setup.launch` file looks as follow:
-```
+```xml
 <launch>
     <arg name="model" default="$(find caffeine_description)/urdf/caffeine.urdf.xacro"/>
 
