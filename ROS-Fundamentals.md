@@ -35,7 +35,7 @@ ROS master can be thought of as the brain which enables nodes to connect to it, 
 
 An instance of a ROS program is called a ROS node. Nodes are generally written in C++ or Python and can be thought of units that perform some form of data processing.
 
-From the pov of the ROS master, nodes can be a *subscriber* and/or *publisher*. **Subscribers** are nodes that "subscribe" to a topic and read the messages published on it. **Publishers** are nodes that "publish" messages to a topic, enabling data transfer between nodes. In essence subscribing and publishing is how a node performs IO operations.
+From the pov of the ROS master, nodes can be a *subscriber* and/or *publisher*. **Subscribers** are nodes that "subscribe" to a topic and read the messages published on it. **Publishers** are nodes that "publish" messages to a topic, enabling data transfer between nodes. In essence, subscribing and publishing is how a node performs IO operations.
 
 The following image shows the relationship between the master, nodes and topics:
 
@@ -102,7 +102,7 @@ cd catkin-ws
 catkin_make
 ```
 
-First we create a workspace folder called `catkin-ws` and an inner folder called `src` - which will hold all our packages. Then run `catkin_make` in `/catkin-ws` to initialize the workspace. `catkin_make` also builds all packages found in `/src`. Note that you will have 2 more folders in `/catkin-ws` after running `catkin_make`: `/build` and `/devel` - you can leave those folders alone, the contain your compiled ROS code.
+First we create a workspace folder called `catkin-ws` and an inner folder called `src` - which will hold all our packages. Then run `catkin_make` in `/catkin-ws` to initialize the workspace. `catkin_make` also builds all packages found in `/src`. Note that you will have 2 more folders in `/catkin-ws` after running `catkin_make`: `/build` and `/devel` - you can leave those folders alone, they contain your compiled ROS code.
 
 To have access to the code we just built, we "source" the terminal. This makes the newly compiled packages visible to the terminal. To source, go into `/catkin-ws` and run:
 ```
@@ -128,7 +128,7 @@ Moreover, if one wants to use someone else's package, then clone the package rep
 
 ## launch files ##
 
-Launch files are written in XML, generally exist in the `/launch` folder of a package and can run multiple nodes, call multiple other launch files as well as set parameters in the ROS parameter server. It also automatically launches/re-uses ROS master.
+Launch files are written in XML, generally exist in the `/launch` folder of a package and can run multiple nodes, call other launch files as well as set parameters in the ROS parameter server. It also automatically launches/re-uses ROS master.
 
 Any launch file is enclosed in the `<launch></launch>` tag. Other common tags are:
 
@@ -152,7 +152,7 @@ For a full list of tags and attributes, see the [ROS wiki](http://wiki.ros.org/r
 
 Given that robots have many moving parts, one must manage the different frames (coordinate systems) that exist. This is done in ROS via the `tf` package - **Note.** the `tf2` package is replacing the `tf` package in ROS.
 
-Mathematically, the relationship between different coordinate systems is described using a transform. A transform is described using a 4x4 matrix and describes the translation, orientation and scale needed to go from one frame to another. If you have a well defined origin, then a transform can describe a frame itself.
+Mathematically, the relationship between different coordinate systems is described using a transform. A transform is described using a 4x4 matrix and describes the translation, rotation and scale needed to go from one frame to another. If you have a well defined origin, then a transform can describe a frame itself.
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/6056d5d070d265ea2226dabdc6d01db43be0bfb0)
 > Example of a TRS 4x4 transform matrix with unit scaling
@@ -165,7 +165,7 @@ The nodes of the tree correspond to frames (ie. a coordinate system) and the edg
 
 # ROS Commands #
 
-There are a variety of cheat sheets giving a high level overview of command line ROS commands that can be found. [This] is one of them (https://w3.cs.jmu.edu/spragunr/CS354_S19/handouts/ROSCheatsheet.pdf). The *important* commands are:
+There are a variety of cheat sheets giving a high level overview of command line ROS commands that can be found. [This](https://w3.cs.jmu.edu/spragunr/CS354_S19/handouts/ROSCheatsheet.pdf) is one of them. The *important* commands are:
 
 `rostopic`
 > `list` to get all current topics.
