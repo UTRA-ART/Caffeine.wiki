@@ -30,7 +30,7 @@ In the interest of time, we put links to external documentation to help get you 
 - [ROS commands](http://wiki.ros.org/ROS/CommandLineTools)
 - [Conventions used in ROS](https://www.ros.org/reps/rep-0103.html)
 
-### Simulation ###
+### [[Simulation Fundamentals]] ###
 - [Gazebo](http://gazebosim.org/tutorials)
   - [Importing CAD models](TODO)
   - [Plugins](http://gazebosim.org/tutorials?tut=ros_gzplugins)
