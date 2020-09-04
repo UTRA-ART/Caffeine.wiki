@@ -15,8 +15,7 @@ Once you have installed Ubuntu, head over to the [README](https://github.com/UTR
 > **NOTE:** probably should make a shell script to automate the installation of ROS and the dependencies we use
 
 ## Learning Resources ##
-In the interest of time, we put links to external documentation to help get you accustomed with key concepts in ROS that pertain to Caffeine.
-> **TODO:** Add summaries for main sections to avoid viewers having to navigate through large documentation
+Below you will find resources linking either to other sections of the wiki or external documentation coming from the ROS wiki, GazeboSim and such. The 3 **Fundamentals** point to wikis that provide an overview on the fundamentals for each of their respective sections. The goal of those wikis is to provide enough background so that one feels ready to start a task pertaining to that section. The overall goal of all these references is to make finding information you are looking for and knowing what information to look for faster and easier!
 
 ### [[ROS Fundamentals]] ###
 - [What is ROS?](https://www.ros.org/about-ros/)
@@ -32,7 +31,6 @@ In the interest of time, we put links to external documentation to help get you 
 
 ### [[Simulation Fundamentals]] ###
 - [Gazebo](http://gazebosim.org/tutorials)
-  - [Importing CAD models](TODO)
   - [Plugins](http://gazebosim.org/tutorials?tut=ros_gzplugins)
   - [World Creation](http://gazebosim.org/tutorials?cat=build_world)
 - [RViz](http://wiki.ros.org/rviz)
@@ -41,10 +39,10 @@ In the interest of time, we put links to external documentation to help get you 
   - [[Caffeine Robot Description File Structure]]
   - [[Publishing the TF Tree]]
 
-### Navigation ###
+### [[Navigation Fundamentals]] ###
 - [[Odometry General Information]]
   - [[Configuring Odometry in ROS]]
 - [[Understanding the Navigation Stack]]
   - [Occupancy Grid](http://docs.ros.org/melodic/api/nav_msgs/html/msg/OccupancyGrid.html)
-- [RTAB Map](http://wiki.ros.org/rtabmap_ros)
+- [RTAB Map](http://wiki.ros.org/rtabmap_ros) (Optional)
 - [[Using AMCL to Localize Against a Static Map]] (Optional)
