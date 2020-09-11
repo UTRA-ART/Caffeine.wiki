@@ -8,7 +8,7 @@ Caffeine is developed using the Robot Operating System (ROS) which is primarily 
 > **NOTE:** each distribution of ROS is specific to a version of Ubuntu
 
 The tricky part in setting up your environment is installing Ubuntu. Our suggestion is to dual-boot over using a Virtual Machine since we run simulations in Gazebo. Here are a few resources for dual-booting:
-- Dual-booting [Ubuntu on Windows](TODO)
+- [[Dual Booting Ubuntu on Windows]]
 - [[Dual Booting Ubuntu on Mac]]
 
 Once you have installed Ubuntu, head over to the [README](https://github.com/UTRA-ART/Caffeine/blob/master/README.md) to complete the installation of ROS melodic.
