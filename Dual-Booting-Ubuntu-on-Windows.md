@@ -1,4 +1,4 @@
-TODO 
+Please follow this link: https://askubuntu.com/questions/1031993/how-to-install-ubuntu-18-04-alongside-windows-10
 
 # Fixing Dualboot after Windows update
 After updating Windows, you may notice that Grub is missing or launchs into Grub terminal. This fix mainly applies to the latter, but should work for the former too but will require additional research. 
