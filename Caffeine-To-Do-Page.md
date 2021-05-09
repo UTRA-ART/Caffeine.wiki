@@ -2,6 +2,7 @@
  - [ ] Add Drift based on Phidget IMU
  - [ ] Set Gaussian noise based on Phidget IMU
  - [ ] Set torque/acceleration based on motor parameters
+ - [ ] Get ZED camera distortion parameters
  - [ ] Set GPS start-time when needed (navsat.yaml)
 
 ### Temporary Code
