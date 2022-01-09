@@ -17,6 +17,10 @@ Once you have installed Ubuntu, head over to the [README](https://github.com/UTR
 ## Learning Resources ##
 Below you will find resources linking either to other sections of the wiki or external documentation coming from the ROS wiki, GazeboSim and such. The 3 **Fundamentals** point to wikis that provide an overview on the fundamentals for each of their respective sections. The goal of those wikis is to provide enough background so that one feels ready to start a task pertaining to that section. The overall goal of all these references is to make finding information you are looking for and knowing what information to look for faster and easier!
 
+### [[Git / GitHub Summary]] ###
+- [[Git Guide]]
+- [[GitHub Guide]]
+
 ### [[ROS Fundamentals]] ###
 - [What is ROS?](https://www.ros.org/about-ros/)
 - [ROS architecture](http://wiki.ros.org/ROS/Concepts)
