@@ -25,7 +25,7 @@ For example, if you want to go back to master, you can do `git checkout master`.
 During development, when you make changes that you want to push to GitHub (e.g. the remote repository), you should do the following:
 ```
 git add <files>
-git commit -m <Useful commit message>
+git commit -m "<Useful commit message>"
 git push -u origin <branch-name>
 ```
 
